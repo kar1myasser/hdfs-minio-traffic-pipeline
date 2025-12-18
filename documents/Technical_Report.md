@@ -4,10 +4,11 @@
 
 **Project Title:** Modern Predictive Data Lake System for Analyzing Weather Impact on Urban Traffic Patterns
 
-**Institution:** [Your Institution Name]  
+**Institution:** Big Data Analytics Course  
 **Course:** Big Data Analytics  
-**Date:** December 14, 2025  
-**Author:** [Your Name]
+**Date:** December 18, 2025  
+**Author:** Karim
+**Repository:** https://github.com/kar1myasser/hdfs-minio-traffic-pipeline
 
 ---
 
