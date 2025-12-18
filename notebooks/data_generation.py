@@ -152,11 +152,19 @@ traffic_df.loc[traffic_df.sample(50).index, "congestion_level"] = (
 # --- 5. SAVE RAW FILES ---
 import os
 
-os.makedirs("../Data/raw", exist_ok=True)  # Ensure folder exists
+# Get the directory where this script is located
+script_dir = os.path.dirname(os.path.abspath(__file__))
+# Go up one level to project root, then into data/raw
+data_raw_path = os.path.join(script_dir, "..", "data", "raw")
 
-weather_df.to_csv("../Data/raw/raw_weather_dataset.csv", index=False)
-traffic_df.to_csv("../Data/raw/raw_traffic_dataset.csv", index=False)
+os.makedirs(data_raw_path, exist_ok=True)  # Ensure folder exists
+
+weather_csv = os.path.join(data_raw_path, "raw_weather_dataset.csv")
+traffic_csv = os.path.join(data_raw_path, "raw_traffic_dataset.csv")
+
+weather_df.to_csv(weather_csv, index=False)
+traffic_df.to_csv(traffic_csv, index=False)
 
 print(f"✅ Generated {len(weather_df)} Weather rows.")
 print(f"✅ Generated {len(traffic_df)} Traffic rows.")
-print("💾 Saved to ../data/raw/")
+print(f"💾 Saved to {os.path.abspath(data_raw_path)}")

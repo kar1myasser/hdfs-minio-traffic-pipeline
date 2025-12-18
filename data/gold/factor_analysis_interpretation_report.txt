@@ -1,0 +1,80 @@
+================================================================================
+FACTOR ANALYSIS INTERPRETATION REPORT
+Weather Impact on Urban Traffic Patterns - London
+================================================================================
+
+Analysis Date: 2025-12-14
+Dataset Size: 5225 hourly observations
+Number of Factors Extracted: 3
+Variance Explained: 40.30%
+
+================================================================================
+
+FACTOR INTERPRETATIONS:
+
+Factor 1:
+  Name: Weather Severity Factor
+  Description: Represents adverse weather conditions (rain, low visibility, strong winds)
+  Key Variables: rain_mm, visibility_m
+
+Factor 2:
+  Name: Traffic Flow Stress Factor
+  Description: Represents traffic congestion and flow disruption
+  Key Variables: vehicle_count, avg_speed_kmh
+
+Factor 3:
+  Name: Factor 3
+  Description: Mixed or unclear interpretation
+  Key Variables: 
+
+
+================================================================================
+
+WEATHER VARIABLES IMPACT ON TRAFFIC:
+
+Weather Variable  Impact Score  Impact (%)
+    visibility_m      1.417610       100.0
+         rain_mm      1.404949        99.1
+   temperature_c      0.466043        32.9
+        humidity      0.075900         5.4
+  wind_speed_kmh      0.066069         4.7
+
+================================================================================
+
+KEY FINDINGS:
+
+1. Most Influential Weather Variable: visibility_m
+   - This variable has the strongest relationship with traffic patterns
+   - Impact score: 100.0%
+
+2. Top 3 Weather Factors Affecting Traffic:
+   1. visibility_m: 100.0%
+   2. rain_mm: 99.1%
+   3. temperature_c: 32.9%
+
+3. Factor Structure:
+   - The analysis identified 3 latent factors
+   - These factors explain 40.3% of total variance
+   - Factors represent distinct patterns in weather-traffic relationships
+
+================================================================================
+
+RECOMMENDATIONS:
+
+1. Priority Monitoring: Focus on visibility_m
+   - Install real-time sensors for this critical variable
+   - Develop predictive alerts based on this variable's thresholds
+
+2. Traffic Management Strategy:
+   - Implement weather-responsive traffic control systems
+   - Adjust signal timing based on identified weather factors
+   - Issue congestion warnings when key weather thresholds are exceeded
+
+3. Further Research:
+   - Investigate interaction effects between top-ranked weather variables
+   - Develop machine learning models using extracted factors as features
+   - Conduct seasonal sub-analysis to identify temporal variations
+
+================================================================================
+END OF REPORT
+================================================================================
